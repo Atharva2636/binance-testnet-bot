@@ -1,0 +1,10 @@
+2026-05-21 20:29:26,506 [INFO] OrderManager: Constructing entry payload for BUY MARKET on BTCUSDT
+2026-05-21 20:29:26,507 [INFO] BinanceClient: Sending POST request to /fapi/v1/order with payload parameters.
+2026-05-21 20:29:27,335 [INFO] BinanceClient: Received HTTP Status Code: 401
+2026-05-21 20:29:27,335 [ERROR] BinanceClient: Binance API returned error status: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-21 20:35:04,565 [INFO] OrderManager: Constructing entry payload for BUY MARKET on BTCUSDT
+2026-05-21 20:35:04,565 [INFO] BinanceClient: Sending POST request to /fapi/v1/order with payload parameters.
+2026-05-21 20:35:05,487 [INFO] BinanceClient: Received HTTP Status Code: 200
+2026-05-21 20:37:29,593 [INFO] OrderManager: Constructing entry payload for SELL LIMIT on BTCUSDT
+2026-05-21 20:37:29,620 [INFO] BinanceClient: Sending POST request to /fapi/v1/order with payload parameters.
+2026-05-21 20:37:30,564 [INFO] BinanceClient: Received HTTP Status Code: 200
